@@ -1,0 +1,12 @@
+[
+  {
+    "nom": "Gestionnaire (fictif)",
+    "email": "gestionnaire@exemple.org",
+    "role": "gestionnaire"
+  },
+  {
+    "nom": "Responsable recettes (fictif)",
+    "email": "recettes@exemple.org",
+    "role": "responsable_recettes"
+  }
+]

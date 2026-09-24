@@ -1,0 +1,20 @@
+[
+  {
+    "nom": "Hyper U",
+    "email_commande": "commandes-hyperu@exemple.org",
+    "telephone": null,
+    "mode_commande": "email_pdf"
+  },
+  {
+    "nom": "Promocash",
+    "email_commande": "promocash@exemple.org",
+    "telephone": null,
+    "mode_commande": "manuel"
+  },
+  {
+    "nom": "Maraîcher du Val (fictif)",
+    "email_commande": null,
+    "telephone": "33600000000",
+    "mode_commande": "sms"
+  }
+]

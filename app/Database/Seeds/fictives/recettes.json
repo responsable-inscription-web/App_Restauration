@@ -1,0 +1,512 @@
+[
+  {
+    "titre": "Dahl de lentilles corail",
+    "type": "plat",
+    "regime": "vegan",
+    "origine": "Inde",
+    "statut": "validee",
+    "allergenes": [],
+    "ingredients": [
+      {
+        "ingredient": "Lentilles corail",
+        "portion": 70,
+        "unite_portion": "g",
+        "precision": null,
+        "section": null
+      },
+      {
+        "ingredient": "Lait de coco",
+        "portion": 8,
+        "unite_portion": "cl",
+        "precision": null,
+        "section": null
+      },
+      {
+        "ingredient": "Oignons",
+        "portion": 40,
+        "unite_portion": "g",
+        "precision": "émincés",
+        "section": null
+      },
+      {
+        "ingredient": "Tomates concassées",
+        "portion": 60,
+        "unite_portion": "g",
+        "precision": null,
+        "section": null
+      },
+      {
+        "ingredient": "Ail",
+        "portion": 0.3,
+        "unite_portion": "gousse",
+        "precision": "haché",
+        "section": null
+      },
+      {
+        "ingredient": "Curry en poudre",
+        "portion": 2,
+        "unite_portion": "g",
+        "precision": null,
+        "section": null
+      },
+      {
+        "ingredient": "Riz basmati",
+        "portion": 70,
+        "unite_portion": "g",
+        "precision": "cuit à part",
+        "section": null
+      }
+    ],
+    "phases": [
+      "Faire revenir oignons et ail 5 min dans une marmite.",
+      "Ajouter le curry, mélanger 1 min.",
+      "Ajouter lentilles rincées, tomates, lait de coco et 2 fois leur volume d'eau.",
+      "Cuire 20 min à frémissement en remuant ; saler en fin de cuisson.",
+      "Cuire le riz à part (1,5 volume d'eau, 12 min)."
+    ]
+  },
+  {
+    "titre": "Carottes râpées orange-cumin",
+    "type": "entree",
+    "regime": "vegan",
+    "origine": "France",
+    "statut": "validee",
+    "allergenes": [],
+    "ingredients": [
+      {
+        "ingredient": "Carottes",
+        "portion": 100,
+        "unite_portion": "g",
+        "precision": "râpées",
+        "section": null
+      },
+      {
+        "ingredient": "Oranges",
+        "portion": 0.25,
+        "unite_portion": "piece",
+        "precision": "jus",
+        "section": null
+      },
+      {
+        "ingredient": "Huile d'olive",
+        "portion": 1,
+        "unite_portion": "cl",
+        "precision": null,
+        "section": null
+      },
+      {
+        "ingredient": "Cumin",
+        "portion": 0.5,
+        "unite_portion": "g",
+        "precision": null,
+        "section": null
+      }
+    ],
+    "phases": [
+      "Râper les carottes.",
+      "Mélanger jus d'orange, huile, cumin, sel.",
+      "Assaisonner au dernier moment."
+    ]
+  },
+  {
+    "titre": "Lasagnes aux légumes",
+    "type": "plat",
+    "regime": "vegetarien",
+    "origine": "Italie",
+    "statut": "validee",
+    "allergenes": [
+      "Gluten",
+      "Lait"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Pâtes à lasagne",
+        "portion": 60,
+        "unite_portion": "g",
+        "precision": null,
+        "section": null
+      },
+      {
+        "ingredient": "Courgettes",
+        "portion": 80,
+        "unite_portion": "g",
+        "precision": "en dés",
+        "section": null
+      },
+      {
+        "ingredient": "Tomates concassées",
+        "portion": 80,
+        "unite_portion": "g",
+        "precision": null,
+        "section": null
+      },
+      {
+        "ingredient": "Mozzarella",
+        "portion": 40,
+        "unite_portion": "g",
+        "precision": null,
+        "section": null
+      },
+      {
+        "ingredient": "Lait",
+        "portion": 10,
+        "unite_portion": "cl",
+        "precision": null,
+        "section": "Béchamel :"
+      },
+      {
+        "ingredient": "Farine de blé",
+        "portion": 8,
+        "unite_portion": "g",
+        "precision": null,
+        "section": "Béchamel :"
+      },
+      {
+        "ingredient": "Beurre",
+        "portion": 6,
+        "unite_portion": "g",
+        "precision": null,
+        "section": "Béchamel :"
+      }
+    ],
+    "phases": [
+      "Préparer la béchamel : fondre le beurre, ajouter la farine, verser le lait en fouettant jusqu'à épaississement.",
+      "Poêler les courgettes 8 min, ajouter les tomates.",
+      "Monter en couches : sauce, pâtes, légumes, béchamel ; finir par la mozzarella.",
+      "Cuire 35 min à 180 °C. Refroidissement rapide si préparé à l'avance."
+    ]
+  },
+  {
+    "titre": "Velouté de potimarron coco",
+    "type": "entree",
+    "regime": "vegan",
+    "origine": "Asie",
+    "statut": "validee",
+    "allergenes": [
+      "Céleri"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Potimarron",
+        "portion": 150,
+        "unite_portion": "g",
+        "precision": "en morceaux, avec la peau",
+        "section": null
+      },
+      {
+        "ingredient": "Lait de coco",
+        "portion": 5,
+        "unite_portion": "cl",
+        "precision": null,
+        "section": null
+      },
+      {
+        "ingredient": "Oignons",
+        "portion": 30,
+        "unite_portion": "g",
+        "precision": null,
+        "section": null
+      },
+      {
+        "ingredient": "Bouillon de légumes",
+        "portion": 0.2,
+        "unite_portion": "cube",
+        "precision": null,
+        "section": null
+      }
+    ],
+    "phases": [
+      "Faire suer les oignons.",
+      "Ajouter potimarron, bouillon et eau à hauteur ; cuire 25 min.",
+      "Mixer avec le lait de coco, rectifier l'assaisonnement."
+    ]
+  },
+  {
+    "titre": "Houmous et crudités",
+    "type": "entree",
+    "regime": "vegan",
+    "origine": "Moyen-Orient",
+    "statut": "validee",
+    "allergenes": [
+      "Sésame"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Pois chiches cuits",
+        "portion": 60,
+        "unite_portion": "g",
+        "precision": null,
+        "section": null
+      },
+      {
+        "ingredient": "Tahini",
+        "portion": 10,
+        "unite_portion": "g",
+        "precision": null,
+        "section": null
+      },
+      {
+        "ingredient": "Citrons",
+        "portion": 0.1,
+        "unite_portion": "piece",
+        "precision": "jus",
+        "section": null
+      },
+      {
+        "ingredient": "Ail",
+        "portion": 0.1,
+        "unite_portion": "gousse",
+        "precision": null,
+        "section": null
+      },
+      {
+        "ingredient": "Carottes",
+        "portion": 50,
+        "unite_portion": "g",
+        "precision": "en bâtonnets",
+        "section": null
+      },
+      {
+        "ingredient": "Concombres",
+        "portion": 0.1,
+        "unite_portion": "piece",
+        "precision": "en bâtonnets",
+        "section": null
+      }
+    ],
+    "phases": [
+      "Mixer pois chiches, tahini, jus de citron, ail et un peu d'eau jusqu'à texture lisse.",
+      "Tailler les crudités en bâtonnets.",
+      "Servir le houmous avec les crudités."
+    ]
+  },
+  {
+    "titre": "Curry de légumes au tofu",
+    "type": "plat",
+    "regime": "vegan",
+    "origine": "Asie",
+    "statut": "validee",
+    "allergenes": [
+      "Soja"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Tofu ferme",
+        "portion": 80,
+        "unite_portion": "g",
+        "precision": "en cubes",
+        "section": null
+      },
+      {
+        "ingredient": "Brocolis",
+        "portion": 80,
+        "unite_portion": "g",
+        "precision": "en fleurettes",
+        "section": null
+      },
+      {
+        "ingredient": "Lait de coco",
+        "portion": 8,
+        "unite_portion": "cl",
+        "precision": null,
+        "section": null
+      },
+      {
+        "ingredient": "Curry en poudre",
+        "portion": 2,
+        "unite_portion": "g",
+        "precision": null,
+        "section": null
+      },
+      {
+        "ingredient": "Tamari",
+        "portion": 1,
+        "unite_portion": "cl",
+        "precision": null,
+        "section": null
+      },
+      {
+        "ingredient": "Riz basmati",
+        "portion": 70,
+        "unite_portion": "g",
+        "precision": "cuit à part",
+        "section": null
+      }
+    ],
+    "phases": [
+      "Dorer le tofu à la poêle avec le tamari.",
+      "Cuire les brocolis 5 min à la vapeur.",
+      "Chauffer lait de coco et curry, ajouter tofu et brocolis.",
+      "Servir avec le riz."
+    ]
+  },
+  {
+    "titre": "Quiche aux poireaux",
+    "type": "plat",
+    "regime": "vegetarien",
+    "origine": "France",
+    "statut": "validee",
+    "allergenes": [
+      "Gluten",
+      "Œufs",
+      "Lait"
+    ],
+    "ingredients": [
+      {
+        "ingredient": "Pâte brisée",
+        "portion": 0.125,
+        "unite_portion": "piece",
+        "precision": null,
+        "section": null
+      },
+      {
+        "ingredient": "Poireaux",
+        "portion": 100,
+        "unite_portion": "g",
+        "precision": "émincés",
+        "section": null
+      },
+      {
+        "ingredient": "Œufs",
+        "portion": 1,
+        "unite_portion": "piece",
+        "precision": null,
+        "section": null
+      },
+      {
+        "ingredient": "Crème fraîche",
+        "portion": 5,
+        "unite_portion": "cl",
+        "precision": null,
+        "section": null
+      }
+    ],
+    "phases": [
+      "Faire fondre les poireaux 15 min.",
+      "Battre œufs et crème, saler, poivrer.",
+      "Garnir les fonds de pâte, verser l'appareil.",
+      "Cuire 35 min à 180 °C."
+    ]
+  },
+  {
+    "titre": "Chili sin carne",
+    "type": "repas_complet",
+    "regime": "vegan",
+    "origine": "Amériques",
+    "statut": "validee",
+    "allergenes": [],
+    "ingredients": [
+      {
+        "ingredient": "Haricots rouges cuits",
+        "portion": 90,
+        "unite_portion": "g",
+        "precision": null,
+        "section": null
+      },
+      {
+        "ingredient": "Maïs doux",
+        "portion": 40,
+        "unite_portion": "g",
+        "precision": null,
+        "section": null
+      },
+      {
+        "ingredient": "Poivrons",
+        "portion": 60,
+        "unite_portion": "g",
+        "precision": null,
+        "section": null
+      },
+      {
+        "ingredient": "Tomates concassées",
+        "portion": 80,
+        "unite_portion": "g",
+        "precision": null,
+        "section": null
+      },
+      {
+        "ingredient": "Oignons",
+        "portion": 30,
+        "unite_portion": "g",
+        "precision": null,
+        "section": null
+      },
+      {
+        "ingredient": "Cumin",
+        "portion": 1,
+        "unite_portion": "g",
+        "precision": null,
+        "section": null
+      },
+      {
+        "ingredient": "Riz basmati",
+        "portion": 70,
+        "unite_portion": "g",
+        "precision": "cuit à part",
+        "section": null
+      }
+    ],
+    "phases": [
+      "Faire revenir oignons et poivrons.",
+      "Ajouter cumin, tomates, haricots et maïs ; mijoter 25 min.",
+      "Servir avec le riz."
+    ]
+  },
+  {
+    "titre": "Taboulé libanais",
+    "type": "entree",
+    "regime": "vegan",
+    "origine": "Moyen-Orient",
+    "statut": "brouillon",
+    "allergenes": [],
+    "ingredients": [
+      {
+        "ingredient": "Boulgour",
+        "portion": 40,
+        "unite_portion": "g",
+        "precision": null,
+        "section": null
+      },
+      {
+        "ingredient": "Persil",
+        "portion": 1,
+        "unite_portion": "tige",
+        "precision": null,
+        "section": null
+      },
+      {
+        "ingredient": "Menthe",
+        "portion": 0.5,
+        "unite_portion": "tige",
+        "precision": null,
+        "section": null
+      },
+      {
+        "ingredient": "Tomates concassées",
+        "portion": 40,
+        "unite_portion": "g",
+        "precision": null,
+        "section": null
+      },
+      {
+        "ingredient": "Citrons",
+        "portion": 0.15,
+        "unite_portion": "piece",
+        "precision": "jus",
+        "section": null
+      },
+      {
+        "ingredient": "Huile d'olive",
+        "portion": 1,
+        "unite_portion": "cl",
+        "precision": null,
+        "section": null
+      }
+    ],
+    "phases": [
+      "Réhydrater le boulgour 20 min.",
+      "Ciseler persil et menthe.",
+      "Mélanger le tout, assaisonner."
+    ]
+  }
+]

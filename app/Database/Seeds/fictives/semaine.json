@@ -1,0 +1,223 @@
+{
+  "date_debut": "2026-10-09",
+  "profil": "standard",
+  "etat": "validee",
+  "services": [
+    {
+      "jour": "2026-10-09",
+      "moment": "midi",
+      "chef": "Camille",
+      "theme": "Inde",
+      "recettes": [
+        {
+          "recette": "Carottes râpées orange-cumin",
+          "role": "entree"
+        },
+        {
+          "recette": "Dahl de lentilles corail",
+          "role": "plat"
+        }
+      ]
+    },
+    {
+      "jour": "2026-10-09",
+      "moment": "soir",
+      "chef": "Louis",
+      "theme": null,
+      "recettes": [
+        {
+          "recette": "Velouté de potimarron coco",
+          "role": "entree"
+        },
+        {
+          "recette": "Quiche aux poireaux",
+          "role": "plat"
+        }
+      ]
+    },
+    {
+      "jour": "2026-10-10",
+      "moment": "midi",
+      "chef": "Inès",
+      "theme": null,
+      "recettes": [
+        {
+          "recette": "Houmous et crudités",
+          "role": "entree"
+        },
+        {
+          "recette": "Lasagnes aux légumes",
+          "role": "plat"
+        }
+      ]
+    },
+    {
+      "jour": "2026-10-10",
+      "moment": "soir",
+      "chef": "Marc",
+      "theme": null,
+      "recettes": [
+        {
+          "recette": "Chili sin carne",
+          "role": "complet"
+        }
+      ]
+    },
+    {
+      "jour": "2026-10-11",
+      "moment": "midi",
+      "chef": "Sophie",
+      "theme": null,
+      "recettes": [
+        {
+          "recette": "Velouté de potimarron coco",
+          "role": "entree"
+        },
+        {
+          "recette": "Curry de légumes au tofu",
+          "role": "plat"
+        }
+      ]
+    },
+    {
+      "jour": "2026-10-11",
+      "moment": "soir",
+      "chef": "Hugo",
+      "theme": null,
+      "recettes": [
+        {
+          "recette": "Carottes râpées orange-cumin",
+          "role": "entree"
+        },
+        {
+          "recette": "Quiche aux poireaux",
+          "role": "plat"
+        }
+      ]
+    },
+    {
+      "jour": "2026-10-12",
+      "moment": "midi",
+      "chef": "Léa (fictive)",
+      "theme": null,
+      "recettes": [
+        {
+          "recette": "Houmous et crudités",
+          "role": "entree"
+        },
+        {
+          "recette": "Dahl de lentilles corail",
+          "role": "plat"
+        }
+      ]
+    },
+    {
+      "jour": "2026-10-12",
+      "moment": "soir",
+      "chef": null,
+      "theme": null,
+      "recettes": [
+        {
+          "recette": "Velouté de potimarron coco",
+          "role": "entree"
+        },
+        {
+          "recette": "Lasagnes aux légumes",
+          "role": "plat"
+        }
+      ]
+    },
+    {
+      "jour": "2026-10-13",
+      "moment": "midi",
+      "chef": "Louis",
+      "theme": null,
+      "recettes": [
+        {
+          "recette": "Chili sin carne",
+          "role": "complet"
+        }
+      ]
+    },
+    {
+      "jour": "2026-10-13",
+      "moment": "soir",
+      "chef": "Inès",
+      "theme": null,
+      "recettes": [
+        {
+          "recette": "Houmous et crudités",
+          "role": "entree"
+        },
+        {
+          "recette": "Curry de légumes au tofu",
+          "role": "plat"
+        }
+      ]
+    },
+    {
+      "jour": "2026-10-14",
+      "moment": "midi",
+      "chef": "Marc",
+      "theme": null,
+      "recettes": [
+        {
+          "recette": "Carottes râpées orange-cumin",
+          "role": "entree"
+        },
+        {
+          "recette": "Lasagnes aux légumes",
+          "role": "plat"
+        }
+      ]
+    },
+    {
+      "jour": "2026-10-14",
+      "moment": "soir",
+      "chef": "Sophie",
+      "theme": null,
+      "recettes": [
+        {
+          "recette": "Velouté de potimarron coco",
+          "role": "entree"
+        },
+        {
+          "recette": "Dahl de lentilles corail",
+          "role": "plat"
+        }
+      ]
+    },
+    {
+      "jour": "2026-10-15",
+      "moment": "midi",
+      "chef": "Hugo",
+      "theme": null,
+      "recettes": [
+        {
+          "recette": "Houmous et crudités",
+          "role": "entree"
+        },
+        {
+          "recette": "Quiche aux poireaux",
+          "role": "plat"
+        }
+      ]
+    },
+    {
+      "jour": "2026-10-15",
+      "moment": "soir",
+      "chef": "Léa (fictive)",
+      "theme": null,
+      "recettes": [
+        {
+          "recette": "Carottes râpées orange-cumin",
+          "role": "entree"
+        },
+        {
+          "recette": "Chili sin carne",
+          "role": "plat"
+        }
+      ]
+    }
+  ]
+}
