@@ -6,147 +6,168 @@
       "service": "petit_dejeuner",
       "total": 38,
       "vegetarien": null,
-      "vsg": null
+      "vsg": null,
+      "source": "kbs2"
     },
     {
       "jour": "2026-10-09",
       "service": "dejeuner",
       "total": 44,
       "vegetarien": 41,
-      "vsg": 3
+      "vsg": 3,
+      "source": "kbs2"
     },
     {
       "jour": "2026-10-09",
       "service": "diner",
       "total": 40,
       "vegetarien": 37,
-      "vsg": 3
+      "vsg": 3,
+      "source": "kbs2"
     },
     {
       "jour": "2026-10-10",
       "service": "petit_dejeuner",
       "total": 60,
       "vegetarien": null,
-      "vsg": null
+      "vsg": null,
+      "source": "kbs2"
     },
     {
       "jour": "2026-10-10",
       "service": "dejeuner",
       "total": 64,
       "vegetarien": 61,
-      "vsg": 3
+      "vsg": 3,
+      "source": "kbs2"
     },
     {
       "jour": "2026-10-10",
       "service": "diner",
       "total": 58,
       "vegetarien": 55,
-      "vsg": 3
+      "vsg": 3,
+      "source": "kbs2"
     },
     {
       "jour": "2026-10-11",
       "service": "petit_dejeuner",
       "total": 62,
       "vegetarien": null,
-      "vsg": null
+      "vsg": null,
+      "source": "kbs2"
     },
     {
       "jour": "2026-10-11",
       "service": "dejeuner",
       "total": 62,
       "vegetarien": 59,
-      "vsg": 3
+      "vsg": 3,
+      "source": "kbs2"
     },
     {
       "jour": "2026-10-11",
       "service": "diner",
       "total": 60,
       "vegetarien": 57,
-      "vsg": 3
+      "vsg": 3,
+      "source": "kbs2"
     },
     {
       "jour": "2026-10-12",
       "service": "petit_dejeuner",
       "total": 45,
       "vegetarien": null,
-      "vsg": null
+      "vsg": null,
+      "source": "kbs2"
     },
     {
       "jour": "2026-10-12",
       "service": "dejeuner",
       "total": 46,
       "vegetarien": 43,
-      "vsg": 3
+      "vsg": 3,
+      "source": "kbs2"
     },
     {
       "jour": "2026-10-12",
       "service": "diner",
       "total": 42,
       "vegetarien": 39,
-      "vsg": 3
+      "vsg": 3,
+      "source": "kbs2"
     },
     {
       "jour": "2026-10-13",
       "service": "petit_dejeuner",
       "total": 40,
       "vegetarien": null,
-      "vsg": null
+      "vsg": null,
+      "source": "kbs2"
     },
     {
       "jour": "2026-10-13",
       "service": "dejeuner",
       "total": 42,
       "vegetarien": 39,
-      "vsg": 3
+      "vsg": 3,
+      "source": "kbs2"
     },
     {
       "jour": "2026-10-13",
       "service": "diner",
       "total": 38,
       "vegetarien": 35,
-      "vsg": 3
+      "vsg": 3,
+      "source": "kbs2"
     },
     {
       "jour": "2026-10-14",
       "service": "petit_dejeuner",
       "total": 39,
       "vegetarien": null,
-      "vsg": null
+      "vsg": null,
+      "source": "kbs2"
     },
     {
       "jour": "2026-10-14",
       "service": "dejeuner",
       "total": 41,
       "vegetarien": 38,
-      "vsg": 3
+      "vsg": 3,
+      "source": "kbs2"
     },
     {
       "jour": "2026-10-14",
       "service": "diner",
       "total": 37,
       "vegetarien": 34,
-      "vsg": 3
+      "vsg": 3,
+      "source": "kbs2"
     },
     {
       "jour": "2026-10-15",
       "service": "petit_dejeuner",
       "total": 41,
       "vegetarien": null,
-      "vsg": null
+      "vsg": null,
+      "source": "kbs2"
     },
     {
       "jour": "2026-10-15",
       "service": "dejeuner",
       "total": 43,
       "vegetarien": 40,
-      "vsg": 3
+      "vsg": 3,
+      "source": "kbs2"
     },
     {
       "jour": "2026-10-15",
       "service": "diner",
       "total": 39,
       "vegetarien": 36,
-      "vsg": 3
+      "vsg": 3,
+      "source": "kbs2"
     }
   ]
 }

@@ -10,5 +10,7 @@ class IngredientModel extends Model
     protected $primaryKey = 'id';
     protected $returnType = 'array';
     protected $useTimestamps = true;
-    // TODO : $allowedFields
+    protected $createdField = 'cree_le';
+    protected $updatedField = 'modifie_le';
+    protected $allowedFields = ['nom', 'unite', 'stock_securite', 'prix_unitaire', 'prix_source', 'contenance', 'fournisseur_id', 'actif', 'cree_le', 'modifie_le'];
 }

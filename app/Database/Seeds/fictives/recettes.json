@@ -3,7 +3,6 @@
     "titre": "Dahl de lentilles corail",
     "type": "plat",
     "regime": "vegan",
-    "origine": "Inde",
     "statut": "validee",
     "allergenes": [],
     "ingredients": [
@@ -69,7 +68,6 @@
     "titre": "Carottes râpées orange-cumin",
     "type": "entree",
     "regime": "vegan",
-    "origine": "France",
     "statut": "validee",
     "allergenes": [],
     "ingredients": [
@@ -112,7 +110,6 @@
     "titre": "Lasagnes aux légumes",
     "type": "plat",
     "regime": "vegetarien",
-    "origine": "Italie",
     "statut": "validee",
     "allergenes": [
       "Gluten",
@@ -180,7 +177,6 @@
     "titre": "Velouté de potimarron coco",
     "type": "entree",
     "regime": "vegan",
-    "origine": "Asie",
     "statut": "validee",
     "allergenes": [
       "Céleri"
@@ -225,7 +221,6 @@
     "titre": "Houmous et crudités",
     "type": "entree",
     "regime": "vegan",
-    "origine": "Moyen-Orient",
     "statut": "validee",
     "allergenes": [
       "Sésame"
@@ -284,7 +279,6 @@
     "titre": "Curry de légumes au tofu",
     "type": "plat",
     "regime": "vegan",
-    "origine": "Asie",
     "statut": "validee",
     "allergenes": [
       "Soja"
@@ -344,7 +338,6 @@
     "titre": "Quiche aux poireaux",
     "type": "plat",
     "regime": "vegetarien",
-    "origine": "France",
     "statut": "validee",
     "allergenes": [
       "Gluten",
@@ -392,7 +385,6 @@
     "titre": "Chili sin carne",
     "type": "repas_complet",
     "regime": "vegan",
-    "origine": "Amériques",
     "statut": "validee",
     "allergenes": [],
     "ingredients": [
@@ -456,7 +448,6 @@
     "titre": "Taboulé libanais",
     "type": "entree",
     "regime": "vegan",
-    "origine": "Moyen-Orient",
     "statut": "brouillon",
     "allergenes": [],
     "ingredients": [

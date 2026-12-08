@@ -9,6 +9,6 @@ class SemaineModel extends Model
     protected $table = 'semaines';
     protected $primaryKey = 'id';
     protected $returnType = 'array';
-    protected $useTimestamps = true;
-    // TODO : $allowedFields
+    protected $useTimestamps = false;   // pas de colonnes created_at / updated_at dans ce schéma
+    protected $allowedFields = ['date_debut', 'profil', 'etat', 'besoins_depuis_jour', 'besoins_depuis_moment', 'menu_type_id'];
 }

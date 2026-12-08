@@ -1,37 +1,45 @@
 {
-  "compte_le": "2026-10-08 20:30:00",
+  "ouvert_le": "2026-10-08 20:30:00",
   "lignes": [
     {
       "ingredient": "Riz basmati",
-      "quantite": 12
+      "quantite": 12,
+      "compte_le": "2026-10-08 20:30:00"
     },
     {
       "ingredient": "Lentilles corail",
-      "quantite": 4.5
+      "quantite": 4.5,
+      "compte_le": "2026-10-08 20:30:00"
     },
     {
       "ingredient": "Lait de coco",
-      "quantite": 3
+      "quantite": 3,
+      "compte_le": "2026-10-08 20:30:00"
     },
     {
       "ingredient": "Tomates concassées",
-      "quantite": 9
+      "quantite": 9,
+      "compte_le": "2026-10-08 20:30:00"
     },
     {
       "ingredient": "Huile d'olive",
-      "quantite": 2.5
+      "quantite": 2.5,
+      "compte_le": "2026-10-08 20:30:00"
     },
     {
       "ingredient": "Pois chiches cuits",
-      "quantite": 0
+      "quantite": 0,
+      "compte_le": "2026-10-08 20:30:00"
     },
     {
       "ingredient": "Œufs",
-      "quantite": 24
+      "quantite": 24,
+      "compte_le": "2026-10-08 20:30:00"
     },
     {
       "ingredient": "Farine de blé",
-      "quantite": 6
+      "quantite": 6,
+      "compte_le": "2026-10-08 20:30:00"
     }
   ]
 }

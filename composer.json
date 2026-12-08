@@ -1,6 +1,6 @@
 {
     "name": "cmkf/restauration-segrais",
-    "description": "Outil de production des repas du pôle restauration (maquette)",
+    "description": "Popote — outil de production des repas du pôle restauration de Segrais (maquette)",
     "type": "project",
     "license": "proprietary",
     "require": {

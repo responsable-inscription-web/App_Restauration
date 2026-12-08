@@ -1,0 +1,207 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Comptage des stocks</title><style>
+  /* COPIE DE RÉFÉRENCE — page de l'appli de comptage v3 (23/10/2026), servie par doGet() via PAGE_COMPTAGE.
+     Hors Apps Script, google.script.run n'existe pas : la page ne se charge pas telle quelle. */
+  * { box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
+  body { margin: 0; background: #f3f4f4; color: #1f2323; padding-bottom: 92px; }
+  button { font-family: inherit; cursor: pointer; }
+  #hdr { position: sticky; top: 0; z-index: 6; background: #137333; color: #fff; padding: 10px 14px; display: flex; gap: 8px; align-items: flex-start; }
+  #hdr .l { flex: 1; min-width: 0; }
+  #titre { font-weight: bold; font-size: 16px; }
+  #etat { font-size: 12px; opacity: .92; margin-top: 2px; }
+  #refresh { border: 1px solid rgba(255,255,255,.6); background: transparent; color: #fff; border-radius: 8px; padding: 6px 10px; font-size: 16px; }
+  #bar { height: 5px; background: rgba(255,255,255,.25); border-radius: 3px; margin-top: 6px; overflow: hidden; }
+  #bar i { display: block; height: 100%; background: #fff; width: 0; }
+  #zones { display: flex; overflow-x: auto; padding: 0 6px; background: #fff; position: sticky; top: 72px; z-index: 5; border-bottom: 1px solid #d7dcdc; }
+  .zone { flex: 0 0 auto; padding: 10px 11px; border: 0; border-bottom: 3px solid transparent; background: transparent; color: #1f2323; font-size: 13px; white-space: nowrap; }
+  .zone.on { color: #137333; border-bottom-color: #137333; font-weight: bold; }
+  .zone small { color: #5f6b6b; font-weight: normal; }
+  #recherche { width: calc(100% - 20px); margin: 8px 10px 0; padding: 9px 10px; font-size: 16px; border: 1px solid #d7dcdc; border-radius: 8px; background: #fff; }
+  .row { margin: 8px 10px; padding: 9px 10px 8px 12px; border-radius: 6px; background: #fff; border: 1px solid #d7dcdc; border-left: 5px solid #d7dcdc; }
+  .row.done { border-left-color: #137333; background: #F1F8E9; }
+  .row.out { border-left-color: #C5221F; background: #FCE8E6; }
+  .top { display: flex; align-items: center; gap: 6px; }
+  .nom { min-width: 0; font-weight: bold; font-size: 15px; }
+  .icon { border: 1px solid #d7dcdc; background: #fff; color: #5f6b6b; border-radius: 8px; width: 34px; height: 30px; font-size: 15px; padding: 0; flex: 0 0 auto; }
+  .icon.has { background: #FFF9C4; border-color: #B45309; color: #B45309; }
+  .mode { margin-left: auto; border: 1px solid #d7dcdc; background: #fff; color: #1f2323; border-radius: 20px; padding: 6px 10px; font-size: 12px; white-space: nowrap; flex: 0 0 auto; }
+  .mode.on { background: #e0e0e0; font-weight: bold; }
+  .mid { display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 8px; flex-wrap: wrap; }
+  input.qte { width: 76px; padding: 10px 4px; font-size: 18px; text-align: center; border: 1px solid #d7dcdc; border-radius: 8px; background: #FFF9C4; }
+  input.qte.small { width: 66px; font-size: 16px; }
+  .u { font-size: 13px; color: #5f6b6b; }
+  .eq { font-size: 14px; font-weight: bold; color: #137333; white-space: nowrap; }
+  .eq.z { color: #C5221F; }
+  .verdict { text-align: center; font-size: 12.5px; margin-top: 5px; font-weight: bold; }
+  .verdict.ok { color: #137333; } .verdict.ko { color: #C5221F; }
+  .bot { margin-top: 6px; display: flex; align-items: center; gap: 8px; font-size: 11.5px; color: #5f6b6b; }
+  .bot .txt { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .bot b { color: #1f2323; }
+  .zero { flex: 0 0 auto; padding: 7px 10px; font-size: 12px; font-weight: bold; border: 1px solid #d7dcdc; border-radius: 20px; background: #fff; color: #5f6b6b; white-space: nowrap; }
+  .row.out .zero { background: #C5221F; border-color: #C5221F; color: #fff; }
+  .com { margin-top: 7px; display: none; }
+  .com.open { display: block; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 6px; }
+  .chip { border: 1px solid #B45309; background: #fff; color: #B45309; border-radius: 20px; padding: 6px 10px; font-size: 12px; }
+  .chip.on { background: #B45309; color: #fff; }
+  .com textarea { width: 100%; font-size: 14px; padding: 7px 8px; border: 1px solid #B45309; border-radius: 8px; background: #FFF9C4; resize: vertical; min-height: 42px; }
+  #basdepage { position: fixed; bottom: 0; left: 0; right: 0; background: #fff; border-top: 1px solid #d7dcdc; padding: 10px 12px; display: flex; gap: 8px; align-items: center; }
+  #sync { flex: 1; padding: 11px; font-size: 15px; font-weight: bold; color: #fff; background: #137333; border: 0; border-radius: 6px; }
+  #sync small { display: block; font-weight: normal; font-size: 11px; opacity: .9; }
+  #sync:disabled { background: #9e9e9e; }
+  #toutBtn { padding: 10px; font-size: 12px; background: #fff; color: #1f2323; border: 1px solid #d7dcdc; border-radius: 6px; }
+  #message { position: fixed; top: 40%; left: 8%; right: 8%; background: #37474F; color: #fff; padding: 16px; border-radius: 10px; text-align: center; display: none; z-index: 10; font-size: 15px; white-space: pre-line; }
+  .vide { text-align: center; color: #999; margin-top: 30px; }
+</style></head><body>
+<div id="hdr"><div class="l"><div id="titre">📦 Comptage des stocks</div><div id="etat">Chargement…</div><div id="bar"><i></i></div></div><button id="refresh" title="Recharger besoins et comptages">↻</button></div>
+<div id="zones"></div>
+<input id="recherche" placeholder="🔍 Rechercher un ingrédient…">
+<div id="liste"></div>
+<div id="basdepage"><button id="toutBtn">Tout afficher</button><button id="sync">📤 Synchroniser<small id="syncinfo"></small></button></div>
+<div id="message"></div>
+<script>
+  var CHIPS = ['DLC courte', 'Abîmé / à jeter', 'Mal rangé', 'Entamé'];
+  var CLE = 'comptage_stocks_v2';
+  var donnees = [], zoneActive = null, tout = false, ouverts = {};
+  var local = {};  // { clé: {v, mode, nb, pb, chip, txt} } — sauvegardé sur l'appareil à chaque geste
+  try { local = JSON.parse(localStorage.getItem(CLE) || '{}') || {}; } catch (e) { local = {}; }
+
+  function sauver() { try { localStorage.setItem(CLE, JSON.stringify(local)); } catch (e) {} }
+  function cle(it) { return it.nom.toLowerCase(); }
+  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;'); }
+  function fr(x) { return String(Math.round(x * 100) / 100).replace('.', ','); }
+  function msg(t, duree) {
+    var m = document.getElementById('message');
+    m.textContent = t; m.style.display = 'block';
+    if (duree) setTimeout(function () { m.style.display = 'none'; }, duree);
+  }
+  function sousUnite(it) { var u = it.unite.toLowerCase(); return u === 'kg' ? 'g' : (u === 'l' ? 'cl' : null); }
+  function contenant(it) { return it.unite.toLowerCase() === 'l' ? 'bouteilles' : 'boîtes'; }
+  function total(it) {   // valeur en unité du référentiel, ou undefined si rien de saisi
+    var e = local[cle(it)]; if (!e) return undefined;
+    if (e.mode === 'box') {
+      var nb = parseFloat(e.nb), pb = parseFloat(e.pb);
+      if (isNaN(nb) || isNaN(pb)) return undefined;
+      return sousUnite(it) === 'cl' ? nb * pb / 100 : nb * pb / 1000;
+    }
+    return (typeof e.v === 'number') ? e.v : undefined;
+  }
+  function commentaire(it) { var e = local[cle(it)]; if (!e) return ''; return [e.chip, e.txt].filter(Boolean).join(' · '); }
+  function entree(it) { var k = cle(it); if (!local[k]) local[k] = { mode: 'u' }; return local[k]; }
+  function nettoyer(it) { var k = cle(it), e = local[k]; if (!e) return; if (total(it) === undefined && !commentaire(it) && e.mode !== 'box') delete local[k]; }
+  function suivis() { return donnees.filter(function (it) { return tout || (it.besoin !== null && it.besoin > 0) || it.secu > 0; }); }
+  function compteOuSaisi(it) { return total(it) !== undefined || it.compte !== null; }
+  function nbASynchroniser() { return suivis().filter(function (it) { return total(it) !== undefined || commentaire(it); }).length; }
+
+  function afficher() {
+    var s = suivis(), zones = {};
+    s.forEach(function (it) { zones[it.zone] = true; });
+    var zl = Object.keys(zones).sort();
+    if (zoneActive === null || zl.indexOf(zoneActive) < 0) zoneActive = zl[0] || null;
+    var zh = '';
+    zl.forEach(function (z) {
+      var zt = s.filter(function (it) { return it.zone === z; }), zc = zt.filter(compteOuSaisi).length;
+      zh += '<button class="zone' + (z === zoneActive ? ' on' : '') + '" data-z="' + esc(z) + '">' + esc(z) + ' <small>' + zc + '/' + zt.length + '</small></button>';
+    });
+    document.getElementById('zones').innerHTML = zh;
+    var filtre = document.getElementById('recherche').value.toLowerCase();
+    var h = '';
+    s.forEach(function (it, i) {
+      if (!filtre && it.zone !== zoneActive) return;
+      if (filtre && it.nom.toLowerCase().indexOf(filtre) < 0) return;
+      var e = local[cle(it)] || {}, t = total(it), com = commentaire(it);
+      var cls = t === undefined ? (it.compte !== null ? ' done' : '') : (t === 0 ? ' out' : ' done');
+      var su = sousUnite(it), cont = contenant(it);
+      h += '<div class="row' + cls + '"><div class="top"><div class="nom">' + esc(it.nom) + '</div>';
+      h += '<button class="icon' + (com ? ' has' : '') + '" data-c="' + i + '" title="Commentaire">💬</button>';
+      if (su) h += '<button class="mode' + (e.mode === 'box' ? ' on' : '') + '" data-m="' + i + '">' + (e.mode === 'box' ? 'en ' + esc(it.unite) : 'en ' + cont) + '</button>';
+      h += '</div><div class="mid">';
+      if (e.mode === 'box') {
+        h += '<input class="qte small" type="number" inputmode="numeric" min="0" placeholder="n" value="' + esc(e.nb || '') + '" data-nb="' + i + '"><span class="u">' + cont + ' ×</span>';
+        h += '<input class="qte small" type="number" inputmode="numeric" min="0" placeholder="' + su + '" value="' + esc(e.pb || (it.cond || '')) + '" data-pb="' + i + '"><span class="u">' + su + '</span>';
+        h += '<span class="eq' + (t === 0 ? ' z' : '') + '">= ' + (t === undefined ? '—' : fr(t)) + ' ' + esc(it.unite) + '</span>';
+      } else {
+        h += '<input class="qte" type="number" inputmode="decimal" step="0.1" min="0" placeholder="—" value="' + (typeof e.v === 'number' ? e.v : '') + '" data-v="' + i + '"><span class="u">' + esc(it.unite) + '</span>';
+      }
+      h += '</div>';
+      if (t !== undefined && it.besoin !== null) {
+        var diff = t - it.besoin;
+        h += '<div class="verdict ' + (diff >= 0 ? 'ok' : 'ko') + '">' + (diff >= 0 ? '✔ couvre le besoin (+' + fr(diff) + ' ' + esc(it.unite) + ')' : '⚠ manque ' + fr(-diff) + ' ' + esc(it.unite)) + '</div>';
+      }
+      h += '<div class="bot"><span class="txt">' + (it.besoin !== null ? 'besoin <b>' + fr(it.besoin) + ' ' + esc(it.unite) + '</b> · ' : '') +
+        'dernier comptage : ' + (it.compte !== null ? '<b>' + fr(it.compte) + ' ' + esc(it.unite) + '</b>' : 'aucun') + (it.secu ? ' · sécurité ' + fr(it.secu) : '') + '</span>';
+      h += '<button class="zero" data-z0="' + i + '">' + (t === 0 ? '✓ épuisé' : 'Épuisé') + '</button></div>';
+      h += '<div class="com' + (ouverts[cle(it)] ? ' open' : '') + '"><div class="chips">' + CHIPS.map(function (c) {
+        return '<button class="chip' + (e.chip === c ? ' on' : '') + '" data-chip="' + i + '" data-val="' + esc(c) + '">' + esc(c) + '</button>'; }).join('') + '</div>';
+      h += '<textarea data-t="' + i + '" placeholder="Précision libre (DLC, nombre de boîtes abîmées…)">' + esc(e.txt || '') + '</textarea>' +
+        (it.com ? '<div class="u" style="margin-top:4px">Déjà noté : ' + esc(it.com) + '</div>' : '') + '</div>';
+      h += '</div>';
+    });
+    document.getElementById('liste').innerHTML = h || '<p class="vide">Aucun ingrédient ici.</p>';
+    majEtat();
+    brancher(s);
+  }
+  function majEtat() {
+    var s = suivis(), deja = s.filter(compteOuSaisi).length, n = nbASynchroniser();
+    document.getElementById('etat').textContent = deja + ' / ' + s.length + ' comptés cette semaine' + (tout ? ' (tous les ingrédients)' : '') + ' · ' + n + ' à envoyer';
+    document.getElementById('bar').firstChild.style.width = (s.length ? Math.round(deja / s.length * 100) : 0) + '%';
+    document.getElementById('syncinfo').textContent = n + ' saisie(s) · le reste du comptage est conservé';
+  }
+  function brancher(s) {
+    var L = document.getElementById('liste');
+    document.querySelectorAll('.zone').forEach(function (b) { b.onclick = function () { zoneActive = b.getAttribute('data-z'); document.getElementById('recherche').value = ''; afficher(); }; });
+    L.querySelectorAll('[data-z0]').forEach(function (b) { b.onclick = function () { var it = s[b.getAttribute('data-z0')], e = entree(it); if (total(it) === 0) { delete e.v; e.nb = ''; } else { e.mode = 'u'; e.v = 0; } nettoyer(it); sauver(); afficher(); }; });
+    L.querySelectorAll('[data-m]').forEach(function (b) { b.onclick = function () { var it = s[b.getAttribute('data-m')], e = entree(it); e.mode = e.mode === 'box' ? 'u' : 'box'; if (e.mode === 'box' && !e.pb && it.cond) e.pb = String(it.cond); sauver(); afficher(); }; });
+    L.querySelectorAll('[data-c]').forEach(function (b) { b.onclick = function () { var k = cle(s[b.getAttribute('data-c')]); ouverts[k] = !ouverts[k]; afficher(); }; });
+    L.querySelectorAll('[data-chip]').forEach(function (b) { b.onclick = function () { var it = s[b.getAttribute('data-chip')], e = entree(it), v = b.getAttribute('data-val'); e.chip = e.chip === v ? '' : v; nettoyer(it); sauver(); afficher(); }; });
+    L.querySelectorAll('[data-v]').forEach(function (inp) { inp.onchange = function () { var it = s[inp.getAttribute('data-v')], e = entree(it); var x = parseFloat(String(inp.value).replace(',', '.')); if (isNaN(x)) delete e.v; else e.v = x; e.mode = 'u'; nettoyer(it); sauver(); afficher(); }; });
+    L.querySelectorAll('[data-nb]').forEach(function (inp) { inp.onchange = function () { var it = s[inp.getAttribute('data-nb')]; entree(it).nb = inp.value; sauver(); afficher(); }; });
+    L.querySelectorAll('[data-pb]').forEach(function (inp) { inp.onchange = function () { var it = s[inp.getAttribute('data-pb')]; entree(it).pb = inp.value; sauver(); afficher(); }; });
+    L.querySelectorAll('[data-t]').forEach(function (ta) { ta.onchange = function () { var it = s[ta.getAttribute('data-t')], e = entree(it); e.txt = ta.value.trim(); nettoyer(it); sauver(); majEtat(); }; });
+  }
+  document.getElementById('recherche').addEventListener('input', afficher);
+  document.getElementById('toutBtn').addEventListener('click', function () {
+    tout = !tout; this.textContent = tout ? 'Besoins seulement' : 'Tout afficher'; zoneActive = null; afficher();
+  });
+  document.getElementById('refresh').addEventListener('click', function () { charger(true); });
+  document.addEventListener('visibilitychange', function () { if (!document.hidden) charger(false); });
+
+  document.getElementById('sync').addEventListener('click', function () {
+    var s = suivis(), valeurs = {}, commentaires = {}, condits = {}, scope = [], n = 0;
+    s.forEach(function (it) {
+      var t = total(it), c = commentaire(it), e = local[cle(it)];
+      if (t === undefined && !c) return;
+      scope.push(it.nom); n++;
+      if (t !== undefined) valeurs[cle(it)] = Math.round(t * 1000) / 1000;
+      if (c) commentaires[cle(it)] = c;
+      if (e && e.mode === 'box' && t !== undefined) { var pb = parseFloat(e.pb); if (pb > 0) condits[cle(it)] = pb; }
+    });
+    if (!n) { msg('Rien à envoyer : aucune saisie.', 2500); return; }
+    var btn = this; btn.disabled = true;
+    msg('⏳ Synchronisation de ' + n + ' ligne(s)…');
+    google.script.run
+      .withSuccessHandler(function (r) {
+        btn.disabled = false;
+        if (r && r.ok) {
+          scope.forEach(function (nom) { delete local[nom.toLowerCase()]; });
+          sauver(); ouverts = {};
+          msg(r.message, 5000);
+          charger(false);
+        } else { msg(r && r.message ? r.message : '⚠ Réponse inattendue', 6000); }
+      })
+      .withFailureHandler(function (e) { btn.disabled = false; msg('⚠ Échec (pas de réseau ?) — les saisies restent sur l\'appareil.\n' + e.message, 6000); })
+      .stockSync(scope, valeurs, commentaires, condits);
+  });
+
+  function charger(annoncer) {
+    if (annoncer) msg('↻ Rechargement…');
+    google.script.run.withSuccessHandler(function (d) {
+      donnees = d.items;
+      document.getElementById('titre').textContent = '📦 Comptage' + (d.semaine ? ' — ' + d.semaine : ' des stocks');
+      var enCours = Object.keys(local).length;
+      if (annoncer) msg('↻ Besoins et comptages rechargés' + (d.semaine ? ' depuis « ' + d.semaine + ' »' : '') + (enCours ? '. ' + enCours + ' saisie(s) en attente conservée(s).' : '.'), 3000);
+      afficher();
+    }).withFailureHandler(function (e) { msg('⚠ Chargement impossible : ' + e.message); }).stockGetData();
+  }
+  charger(false);
+  if (Object.keys(local).length) msg('📝 ' + Object.keys(local).length + ' saisie(s) en attente reprise(s) de la session précédente.', 3500);
+</script></body></html>

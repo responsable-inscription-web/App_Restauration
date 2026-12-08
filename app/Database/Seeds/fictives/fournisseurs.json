@@ -1,20 +1,38 @@
 [
   {
-    "nom": "Hyper U",
-    "email_commande": "commandes-hyperu@exemple.org",
+    "nom": "Drive - Hyper U",
+    "email_commande": null,
     "telephone": null,
-    "mode_commande": "email_pdf"
-  },
-  {
-    "nom": "Promocash",
-    "email_commande": "promocash@exemple.org",
-    "telephone": null,
-    "mode_commande": "manuel"
+    "mode_commande": "liste_pdf",
+    "ordre_commande": 1,
+    "delai_jours": null,
+    "heure_limite": null
   },
   {
     "nom": "Maraîcher du Val (fictif)",
     "email_commande": null,
     "telephone": "33600000000",
-    "mode_commande": "sms"
+    "mode_commande": "sms",
+    "ordre_commande": 2,
+    "delai_jours": null,
+    "heure_limite": null
+  },
+  {
+    "nom": "Cadencier - Hyper U",
+    "email_commande": "commandes-hyperu@exemple.org",
+    "telephone": null,
+    "mode_commande": "brouillon_email_pdf",
+    "ordre_commande": 3,
+    "delai_jours": 1,
+    "heure_limite": null
+  },
+  {
+    "nom": "Promocash",
+    "email_commande": "promocash@exemple.org",
+    "telephone": null,
+    "mode_commande": "manuel",
+    "ordre_commande": 4,
+    "delai_jours": null,
+    "heure_limite": null
   }
 ]

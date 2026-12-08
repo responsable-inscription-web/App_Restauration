@@ -1,34 +1,30 @@
 [
   {
-    "article": "Pain",
+    "ingredient": "Pain",
     "qte_fixe": null,
-    "unite": "pièces",
     "base_repas": "petit_dejeuner",
     "qte_par_personne": 0.08,
-    "fournisseur": "Hyper U"
+    "note": null
   },
   {
-    "article": "Café moulu",
+    "ingredient": "Café moulu",
     "qte_fixe": 2,
-    "unite": "kg",
     "base_repas": null,
     "qte_par_personne": null,
-    "fournisseur": "Promocash"
+    "note": null
   },
   {
-    "article": "Lait végétal",
+    "ingredient": "Lait végétal",
     "qte_fixe": null,
-    "unite": "L",
     "base_repas": "petit_dejeuner",
     "qte_par_personne": 0.1,
-    "fournisseur": "Promocash"
+    "note": null
   },
   {
-    "article": "Pommes",
+    "ingredient": "Pommes",
     "qte_fixe": null,
-    "unite": "kg",
     "base_repas": "tous",
     "qte_par_personne": 0.05,
-    "fournisseur": "Maraîcher du Val (fictif)"
+    "note": null
   }
 ]
