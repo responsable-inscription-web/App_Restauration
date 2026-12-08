@@ -1,5 +1,14 @@
 # Journal des changements
 
+## 2026-12-09 — Prototype Popote en ligne
+
+- L'ancien prototype « Safran » est remplacé par le **prototype Popote** (style « Ardoise ») sur
+  GitHub Pages : 15 écrans (semaine, menu, repas et chefs, inventaire, besoins, commandes,
+  fournisseurs, appli de comptage, impressions, recettes, fiche recette, ingrédients, menus types,
+  santé du système, maintenance), choix de la semaine travaillée, choix d'affichage par écran.
+- Structure : `prototype/app.js` (navigation, état, événements), `prototype/popote.css`,
+  `prototype/donnees.js` (données fictives), `prototype/ecrans/*.js` (un fichier par écran).
+
 ## 2026-12-08 (soir) — Décisions des maquettes Popote
 
 - Nom de l'outil : **Popote**. Direction graphique retenue : « Ardoise » (menu latéral sombre).

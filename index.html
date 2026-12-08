@@ -3,23 +3,41 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Restauration Segrais — prototype</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="prototype/app.css">
+<title>Popote — Cuisine de Segrais (prototype)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="prototype/popote.css">
 </head>
 <body>
-<header class="barre">
-  <a class="app" href="#semaine">Restauration Segrais</a>
-  <nav aria-label="Écrans">
-    <a href="#semaine">Semaine</a><a href="#menu">Menu</a><a href="#repas">Repas</a><a href="#inventaire">Inventaire</a>
-    <a href="#besoins">Besoins</a><a href="#courses">Courses</a><a href="#fiches">Fiches</a><a href="#recettes">Recettes</a><a href="#rota">ROTA</a>
-  </nav>
-</header>
-<div class="bandeau-demo"><span>Prototype de démonstration — données entièrement fictives, enregistrées uniquement dans ce navigateur. Aucun e-mail n'est envoyé.</span><button data-action="reinit">Remettre la démo à zéro</button></div>
-<main id="app"></main>
-<dialog id="dlg" aria-label="Fenêtre"></dialog>
+<div class="app" id="app">
+  <nav class="nav" id="nav" aria-label="Écrans de Popote"></nav>
+  <div class="colonne">
+    <div class="bandeau-demo" role="note">
+      <span>Prototype de démonstration — données fictives, rien n'est enregistré ni envoyé.</span>
+      <button type="button" data-global="reinit">Remettre la démo à zéro</button>
+    </div>
+    <div class="barre-forme" id="barre-forme" hidden></div>
+    <main class="ecran" id="ecran" tabindex="-1"></main>
+  </div>
+</div>
 <script src="prototype/donnees.js"></script>
 <script src="prototype/app.js"></script>
+<script src="prototype/ecrans/semaine.js"></script>
+<script src="prototype/ecrans/menu.js"></script>
+<script src="prototype/ecrans/repas.js"></script>
+<script src="prototype/ecrans/menus-types.js"></script>
+<script src="prototype/ecrans/inventaire.js"></script>
+<script src="prototype/ecrans/besoins.js"></script>
+<script src="prototype/ecrans/commandes.js"></script>
+<script src="prototype/ecrans/fournisseurs.js"></script>
+<script src="prototype/ecrans/comptage.js"></script>
+<script src="prototype/ecrans/impressions.js"></script>
+<script src="prototype/ecrans/recettes.js"></script>
+<script src="prototype/ecrans/recette.js"></script>
+<script src="prototype/ecrans/ingredients.js"></script>
+<script src="prototype/ecrans/sante.js"></script>
+<script src="prototype/ecrans/maintenance.js"></script>
+<script>Popote.demarrer();</script>
 </body>
 </html>

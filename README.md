@@ -45,8 +45,9 @@ app/Views/                  Écrans (squelettes)
 tests/unit/                 Tests des règles de gestion
 outils/migration-sheets/    Reprise des données depuis la Bibliothèque (spécification d'export.gs)
 outils/appli-comptage-actuelle/  Copie de référence du code de l'appli de comptage v3 (à ne pas déployer)
-index.html, prototype/      Ancien prototype cliquable « Safran » (GitHub Pages) — remplacé par les
-                            maquettes Popote « Ardoise » (canvas claude.ai)
+index.html, prototype/      Prototype cliquable Popote (style « Ardoise »), publié sur GitHub Pages :
+                            un fichier par écran dans prototype/ecrans/, données fictives dans
+                            prototype/donnees.js
 ```
 
 ## Documentation
@@ -85,8 +86,9 @@ index.html, prototype/      Ancien prototype cliquable « Safran » (GitHub Page
 - **Maquettes de design** (forme modifiable, à arbitrer avec le responsable restauration) :
   canvas claude.ai « Restauration Segrais — maquettes de l'outil cible » — tableau de bord de
   la semaine, menu, besoins et courses, appli de comptage (téléphone), fiche cuisine A4.
-- **Prototype cliquable** (données fictives, dans le navigateur) :
-  <https://responsable-inscription-web.github.io/App_Restauration/>
+- **Prototype cliquable Popote** (données fictives, tout se passe dans le navigateur, rien n'est
+  envoyé) : <https://responsable-inscription-web.github.io/App_Restauration/> — les 15 écrans,
+  le choix de la semaine travaillée et le choix d'affichage (« Affichage » en haut à droite).
 
 ## Démarrer (quand le squelette sera complété)
 
