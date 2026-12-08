@@ -7,15 +7,15 @@
       "jour": "2026-10-09",
       "moment": "midi",
       "chef": "Camille",
-      "theme": "Inde",
+      "theme": "Repas de fête",
       "recettes": [
         {
           "recette": "Carottes râpées orange-cumin",
-          "role": "entree"
+          "position": 1
         },
         {
           "recette": "Dahl de lentilles corail",
-          "role": "plat"
+          "position": 2
         }
       ]
     },
@@ -27,11 +27,11 @@
       "recettes": [
         {
           "recette": "Velouté de potimarron coco",
-          "role": "entree"
+          "position": 1
         },
         {
           "recette": "Quiche aux poireaux",
-          "role": "plat"
+          "position": 2
         }
       ]
     },
@@ -43,11 +43,11 @@
       "recettes": [
         {
           "recette": "Houmous et crudités",
-          "role": "entree"
+          "position": 1
         },
         {
           "recette": "Lasagnes aux légumes",
-          "role": "plat"
+          "position": 2
         }
       ]
     },
@@ -59,7 +59,7 @@
       "recettes": [
         {
           "recette": "Chili sin carne",
-          "role": "complet"
+          "position": 1
         }
       ]
     },
@@ -71,11 +71,11 @@
       "recettes": [
         {
           "recette": "Velouté de potimarron coco",
-          "role": "entree"
+          "position": 1
         },
         {
           "recette": "Curry de légumes au tofu",
-          "role": "plat"
+          "position": 2
         }
       ]
     },
@@ -87,11 +87,11 @@
       "recettes": [
         {
           "recette": "Carottes râpées orange-cumin",
-          "role": "entree"
+          "position": 1
         },
         {
           "recette": "Quiche aux poireaux",
-          "role": "plat"
+          "position": 2
         }
       ]
     },
@@ -103,11 +103,11 @@
       "recettes": [
         {
           "recette": "Houmous et crudités",
-          "role": "entree"
+          "position": 1
         },
         {
           "recette": "Dahl de lentilles corail",
-          "role": "plat"
+          "position": 2
         }
       ]
     },
@@ -119,11 +119,11 @@
       "recettes": [
         {
           "recette": "Velouté de potimarron coco",
-          "role": "entree"
+          "position": 1
         },
         {
           "recette": "Lasagnes aux légumes",
-          "role": "plat"
+          "position": 2
         }
       ]
     },
@@ -135,7 +135,7 @@
       "recettes": [
         {
           "recette": "Chili sin carne",
-          "role": "complet"
+          "position": 1
         }
       ]
     },
@@ -147,11 +147,11 @@
       "recettes": [
         {
           "recette": "Houmous et crudités",
-          "role": "entree"
+          "position": 1
         },
         {
           "recette": "Curry de légumes au tofu",
-          "role": "plat"
+          "position": 2
         }
       ]
     },
@@ -163,11 +163,11 @@
       "recettes": [
         {
           "recette": "Carottes râpées orange-cumin",
-          "role": "entree"
+          "position": 1
         },
         {
           "recette": "Lasagnes aux légumes",
-          "role": "plat"
+          "position": 2
         }
       ]
     },
@@ -179,11 +179,11 @@
       "recettes": [
         {
           "recette": "Velouté de potimarron coco",
-          "role": "entree"
+          "position": 1
         },
         {
           "recette": "Dahl de lentilles corail",
-          "role": "plat"
+          "position": 2
         }
       ]
     },
@@ -195,11 +195,11 @@
       "recettes": [
         {
           "recette": "Houmous et crudités",
-          "role": "entree"
+          "position": 1
         },
         {
           "recette": "Quiche aux poireaux",
-          "role": "plat"
+          "position": 2
         }
       ]
     },
@@ -211,13 +211,15 @@
       "recettes": [
         {
           "recette": "Carottes râpées orange-cumin",
-          "role": "entree"
+          "position": 1
         },
         {
           "recette": "Chili sin carne",
-          "role": "plat"
+          "position": 2
         }
       ]
     }
-  ]
+  ],
+  "besoins_depuis_jour": null,
+  "besoins_depuis_moment": null
 }

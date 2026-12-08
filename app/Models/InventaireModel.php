@@ -9,6 +9,6 @@ class InventaireModel extends Model
     protected $table = 'inventaires';
     protected $primaryKey = 'id';
     protected $returnType = 'array';
-    protected $useTimestamps = true;
-    // TODO : $allowedFields
+    protected $useTimestamps = false;   // pas de colonnes created_at / updated_at dans ce schéma
+    protected $allowedFields = ['semaine_id', 'ouvert_le'];
 }

@@ -1,0 +1,16 @@
+# Dépendances et configuration locale (CodeIgniter 4)
+/vendor/
+.env
+/writable/*
+!/writable/.gitkeep
+.phpunit.result.cache
+/build/
+*.log
+
+# Fichiers système et éditeurs
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/

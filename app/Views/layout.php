@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title><?= esc($titre ?? 'Restauration') ?></title>
+  <title><?= esc($titre ?? 'Popote') ?></title>
   <style>
     body { font-family: system-ui, sans-serif; margin: 0 auto; max-width: 60rem; padding: 1rem; line-height: 1.5; }
     nav a { margin-right: 1rem; }

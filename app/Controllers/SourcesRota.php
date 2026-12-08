@@ -8,6 +8,8 @@ use App\Services\ChefsRota;
  * Liens des ROTA mensuelles (ADR-004).
  * Écran : liste des mois avec leur lien, champ « Lien de la ROTA » + mois + année.
  * Remplace le changement manuel de l'IMPORTRANGE dans chaque fichier semaine.
+ * Les chefs sont ensuite relus automatiquement 2 fois par jour (`php spark rota:relire`) ;
+ * relireMaintenant() = bouton « Mettre à jour maintenant », acquitter() = alerte de changement vue.
  */
 class SourcesRota extends BaseController
 {
